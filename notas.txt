@@ -1,0 +1,11 @@
+MI PROYECTO
+
+Archivos:
+- index.html: contiene la estructura de la página.
+- script.js: contiene la funcionalidad de JavaScript.
+- notas.txt: contiene información y notas del proyecto.
+
+Para ejecutarlo:
+1. Abre index.html en un navegador.
+2. Pulsa el botón.
+3. Debería aparecer un mensaje indicando que JavaScript funciona.
